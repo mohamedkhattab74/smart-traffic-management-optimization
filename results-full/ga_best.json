@@ -1,0 +1,1376 @@
+{
+  "champion_seed": 22,
+  "genome": [
+    92.21235258320232,
+    0.8960033980237428,
+    0.3470809265560396,
+    0.8796243554515198,
+    0.2651920959191954,
+    82.20025944393686,
+    0.6019107742950041,
+    0.1376105930734905,
+    0.5846681640586583,
+    0.1615476307782962
+  ],
+  "plan_a": [
+    29,
+    11,
+    28,
+    8
+  ],
+  "plan_b": [
+    25,
+    8,
+    25,
+    8
+  ],
+  "cycle_a": 92,
+  "cycle_b": 82,
+  "train_cost": 0.9238597004267304,
+  "validation_cost": 1.0895559211403938,
+  "fitness_evaluation_calls": 4680,
+  "unique_fitness_evaluations": 4407,
+  "training_simulation_episodes": 79326,
+  "validation_simulation_episodes": 27,
+  "runtime_s": 1465.4711820000084,
+  "runs": [
+    {
+      "seed": 11,
+      "genome": [
+        92.07667719436293,
+        0.8657905146614677,
+        0.33411728492977766,
+        0.8322472604370126,
+        0.1376027664501413,
+        99.6735879591606,
+        0.9289131149871819,
+        0.3732054574880873,
+        0.8777152728420404,
+        0.324150000623681
+      ],
+      "plan_a": [
+        29,
+        11,
+        28,
+        8
+      ],
+      "plan_b": [
+        31,
+        13,
+        29,
+        11
+      ],
+      "train_cost": 0.9343225552505251,
+      "validation_cost": 1.1020565031956535,
+      "fitness_evaluation_calls": 1560,
+      "unique_fitness_evaluations": 1495,
+      "training_simulation_episodes": 26910,
+      "validation_simulation_episodes": 9,
+      "runtime_s": 520.9059597000014,
+      "history": [
+        {
+          "generation": 0,
+          "best_cost": 1.5252476510200428,
+          "mean_cost": 3.8274955234882335,
+          "worst_cost": 7.4367052396160425,
+          "cumulative_fitness_evaluation_calls": 40,
+          "cumulative_unique_fitness_evaluations": 40,
+          "cumulative_training_episodes": 720,
+          "elapsed_s": 15.492246200010413
+        },
+        {
+          "generation": 1,
+          "best_cost": 1.2121549101407305,
+          "mean_cost": 2.2371861316313173,
+          "worst_cost": 4.989896967464158,
+          "cumulative_fitness_evaluation_calls": 78,
+          "cumulative_unique_fitness_evaluations": 77,
+          "cumulative_training_episodes": 1386,
+          "elapsed_s": 26.045350500004133
+        },
+        {
+          "generation": 2,
+          "best_cost": 1.1791241323317931,
+          "mean_cost": 1.5345619172906368,
+          "worst_cost": 2.2434271209531693,
+          "cumulative_fitness_evaluation_calls": 116,
+          "cumulative_unique_fitness_evaluations": 114,
+          "cumulative_training_episodes": 2052,
+          "elapsed_s": 36.50860720001219
+        },
+        {
+          "generation": 3,
+          "best_cost": 1.0933030637905372,
+          "mean_cost": 1.2978988494674515,
+          "worst_cost": 1.7362298942731875,
+          "cumulative_fitness_evaluation_calls": 154,
+          "cumulative_unique_fitness_evaluations": 150,
+          "cumulative_training_episodes": 2700,
+          "elapsed_s": 46.41367030001129
+        },
+        {
+          "generation": 4,
+          "best_cost": 1.046413977233033,
+          "mean_cost": 1.1704521773704735,
+          "worst_cost": 1.3355665102663525,
+          "cumulative_fitness_evaluation_calls": 192,
+          "cumulative_unique_fitness_evaluations": 185,
+          "cumulative_training_episodes": 3330,
+          "elapsed_s": 55.97417070000665
+        },
+        {
+          "generation": 5,
+          "best_cost": 1.005853828768678,
+          "mean_cost": 1.1329464127326423,
+          "worst_cost": 1.4821083976839757,
+          "cumulative_fitness_evaluation_calls": 230,
+          "cumulative_unique_fitness_evaluations": 223,
+          "cumulative_training_episodes": 4014,
+          "elapsed_s": 67.57362090000242
+        },
+        {
+          "generation": 6,
+          "best_cost": 1.005853828768678,
+          "mean_cost": 1.113157803908117,
+          "worst_cost": 1.2448684251120972,
+          "cumulative_fitness_evaluation_calls": 268,
+          "cumulative_unique_fitness_evaluations": 261,
+          "cumulative_training_episodes": 4698,
+          "elapsed_s": 79.97308609999891
+        },
+        {
+          "generation": 7,
+          "best_cost": 0.9931919564531823,
+          "mean_cost": 1.063178292609263,
+          "worst_cost": 1.1684953970301786,
+          "cumulative_fitness_evaluation_calls": 306,
+          "cumulative_unique_fitness_evaluations": 296,
+          "cumulative_training_episodes": 5328,
+          "elapsed_s": 95.54806980000285
+        },
+        {
+          "generation": 8,
+          "best_cost": 0.9822609041608961,
+          "mean_cost": 1.0553171150960323,
+          "worst_cost": 1.1975136622064622,
+          "cumulative_fitness_evaluation_calls": 344,
+          "cumulative_unique_fitness_evaluations": 330,
+          "cumulative_training_episodes": 5940,
+          "elapsed_s": 109.8583318000019
+        },
+        {
+          "generation": 9,
+          "best_cost": 0.9688561409658207,
+          "mean_cost": 1.040490908492735,
+          "worst_cost": 1.1388330908155178,
+          "cumulative_fitness_evaluation_calls": 382,
+          "cumulative_unique_fitness_evaluations": 366,
+          "cumulative_training_episodes": 6588,
+          "elapsed_s": 123.25932690000627
+        },
+        {
+          "generation": 10,
+          "best_cost": 0.9688561409658207,
+          "mean_cost": 1.0382037504637123,
+          "worst_cost": 1.136160282655381,
+          "cumulative_fitness_evaluation_calls": 420,
+          "cumulative_unique_fitness_evaluations": 404,
+          "cumulative_training_episodes": 7272,
+          "elapsed_s": 137.08466040001076
+        },
+        {
+          "generation": 11,
+          "best_cost": 0.9688561409658207,
+          "mean_cost": 1.0431285720652874,
+          "worst_cost": 1.1788009133792605,
+          "cumulative_fitness_evaluation_calls": 458,
+          "cumulative_unique_fitness_evaluations": 441,
+          "cumulative_training_episodes": 7938,
+          "elapsed_s": 152.27114730000903
+        },
+        {
+          "generation": 12,
+          "best_cost": 0.9641698293609932,
+          "mean_cost": 1.0356276740327057,
+          "worst_cost": 1.1332787239683892,
+          "cumulative_fitness_evaluation_calls": 496,
+          "cumulative_unique_fitness_evaluations": 479,
+          "cumulative_training_episodes": 8622,
+          "elapsed_s": 165.72807120000653
+        },
+        {
+          "generation": 13,
+          "best_cost": 0.9641698293609932,
+          "mean_cost": 1.0362658913511866,
+          "worst_cost": 1.193185985968773,
+          "cumulative_fitness_evaluation_calls": 534,
+          "cumulative_unique_fitness_evaluations": 516,
+          "cumulative_training_episodes": 9288,
+          "elapsed_s": 178.22432720000506
+        },
+        {
+          "generation": 14,
+          "best_cost": 0.9641698293609932,
+          "mean_cost": 1.0461443707528375,
+          "worst_cost": 1.3331053553615286,
+          "cumulative_fitness_evaluation_calls": 572,
+          "cumulative_unique_fitness_evaluations": 554,
+          "cumulative_training_episodes": 9972,
+          "elapsed_s": 193.08284890001232
+        },
+        {
+          "generation": 15,
+          "best_cost": 0.9615169326210898,
+          "mean_cost": 1.028059639364761,
+          "worst_cost": 1.2391186879111238,
+          "cumulative_fitness_evaluation_calls": 610,
+          "cumulative_unique_fitness_evaluations": 592,
+          "cumulative_training_episodes": 10656,
+          "elapsed_s": 206.48606930000824
+        },
+        {
+          "generation": 16,
+          "best_cost": 0.9615169326210898,
+          "mean_cost": 1.0274780690511498,
+          "worst_cost": 1.1275237323575167,
+          "cumulative_fitness_evaluation_calls": 648,
+          "cumulative_unique_fitness_evaluations": 629,
+          "cumulative_training_episodes": 11322,
+          "elapsed_s": 220.83617120000417
+        },
+        {
+          "generation": 17,
+          "best_cost": 0.9615169326210898,
+          "mean_cost": 1.032278219125951,
+          "worst_cost": 1.1656052434290354,
+          "cumulative_fitness_evaluation_calls": 686,
+          "cumulative_unique_fitness_evaluations": 665,
+          "cumulative_training_episodes": 11970,
+          "elapsed_s": 232.66916670001228
+        },
+        {
+          "generation": 18,
+          "best_cost": 0.9615169326210898,
+          "mean_cost": 1.0185092807800034,
+          "worst_cost": 1.1237684551730336,
+          "cumulative_fitness_evaluation_calls": 724,
+          "cumulative_unique_fitness_evaluations": 703,
+          "cumulative_training_episodes": 12654,
+          "elapsed_s": 245.99173340000561
+        },
+        {
+          "generation": 19,
+          "best_cost": 0.9615169326210898,
+          "mean_cost": 1.0246125967826356,
+          "worst_cost": 1.1482780810306101,
+          "cumulative_fitness_evaluation_calls": 762,
+          "cumulative_unique_fitness_evaluations": 741,
+          "cumulative_training_episodes": 13338,
+          "elapsed_s": 259.4695511000027
+        },
+        {
+          "generation": 20,
+          "best_cost": 0.9487442408850763,
+          "mean_cost": 1.0247810982097811,
+          "worst_cost": 1.1645734653094906,
+          "cumulative_fitness_evaluation_calls": 800,
+          "cumulative_unique_fitness_evaluations": 778,
+          "cumulative_training_episodes": 14004,
+          "elapsed_s": 270.53018200000224
+        },
+        {
+          "generation": 21,
+          "best_cost": 0.9487442408850763,
+          "mean_cost": 1.0052187377732953,
+          "worst_cost": 1.1054044532349125,
+          "cumulative_fitness_evaluation_calls": 838,
+          "cumulative_unique_fitness_evaluations": 816,
+          "cumulative_training_episodes": 14688,
+          "elapsed_s": 284.02249210000446
+        },
+        {
+          "generation": 22,
+          "best_cost": 0.9487442408850763,
+          "mean_cost": 0.9985688155765375,
+          "worst_cost": 1.1241433336373545,
+          "cumulative_fitness_evaluation_calls": 876,
+          "cumulative_unique_fitness_evaluations": 852,
+          "cumulative_training_episodes": 15336,
+          "elapsed_s": 296.657271700009
+        },
+        {
+          "generation": 23,
+          "best_cost": 0.9448931182598894,
+          "mean_cost": 0.9951253561714569,
+          "worst_cost": 1.101910406102409,
+          "cumulative_fitness_evaluation_calls": 914,
+          "cumulative_unique_fitness_evaluations": 887,
+          "cumulative_training_episodes": 15966,
+          "elapsed_s": 311.237031200013
+        },
+        {
+          "generation": 24,
+          "best_cost": 0.9425320594665391,
+          "mean_cost": 0.9905834625348737,
+          "worst_cost": 1.036147375461356,
+          "cumulative_fitness_evaluation_calls": 952,
+          "cumulative_unique_fitness_evaluations": 923,
+          "cumulative_training_episodes": 16614,
+          "elapsed_s": 321.5627826000127
+        },
+        {
+          "generation": 25,
+          "best_cost": 0.9425320594665391,
+          "mean_cost": 0.9929649513255374,
+          "worst_cost": 1.0727746203129582,
+          "cumulative_fitness_evaluation_calls": 990,
+          "cumulative_unique_fitness_evaluations": 959,
+          "cumulative_training_episodes": 17262,
+          "elapsed_s": 332.16791730000114
+        },
+        {
+          "generation": 26,
+          "best_cost": 0.9425320594665391,
+          "mean_cost": 0.9834228817691886,
+          "worst_cost": 1.071203881727906,
+          "cumulative_fitness_evaluation_calls": 1028,
+          "cumulative_unique_fitness_evaluations": 991,
+          "cumulative_training_episodes": 17838,
+          "elapsed_s": 343.498038500009
+        },
+        {
+          "generation": 27,
+          "best_cost": 0.9425320594665391,
+          "mean_cost": 0.9928637804040543,
+          "worst_cost": 1.0899692740341274,
+          "cumulative_fitness_evaluation_calls": 1066,
+          "cumulative_unique_fitness_evaluations": 1028,
+          "cumulative_training_episodes": 18504,
+          "elapsed_s": 354.5683444000024
+        },
+        {
+          "generation": 28,
+          "best_cost": 0.940888759236737,
+          "mean_cost": 0.9931889816209413,
+          "worst_cost": 1.0800207727257816,
+          "cumulative_fitness_evaluation_calls": 1104,
+          "cumulative_unique_fitness_evaluations": 1065,
+          "cumulative_training_episodes": 19170,
+          "elapsed_s": 367.4965788000118
+        },
+        {
+          "generation": 29,
+          "best_cost": 0.9343225552505251,
+          "mean_cost": 1.0108915714920248,
+          "worst_cost": 1.417614977404543,
+          "cumulative_fitness_evaluation_calls": 1142,
+          "cumulative_unique_fitness_evaluations": 1102,
+          "cumulative_training_episodes": 19836,
+          "elapsed_s": 379.7530306000117
+        },
+        {
+          "generation": 30,
+          "best_cost": 0.9343225552505251,
+          "mean_cost": 1.0000242344342083,
+          "worst_cost": 1.089342278265588,
+          "cumulative_fitness_evaluation_calls": 1180,
+          "cumulative_unique_fitness_evaluations": 1138,
+          "cumulative_training_episodes": 20484,
+          "elapsed_s": 396.5956006000051
+        },
+        {
+          "generation": 31,
+          "best_cost": 0.9343225552505251,
+          "mean_cost": 1.0011166992938765,
+          "worst_cost": 1.1565867886468608,
+          "cumulative_fitness_evaluation_calls": 1218,
+          "cumulative_unique_fitness_evaluations": 1172,
+          "cumulative_training_episodes": 21096,
+          "elapsed_s": 410.17540920000465
+        },
+        {
+          "generation": 32,
+          "best_cost": 0.9343225552505251,
+          "mean_cost": 0.9991269518037106,
+          "worst_cost": 1.1548373209695388,
+          "cumulative_fitness_evaluation_calls": 1256,
+          "cumulative_unique_fitness_evaluations": 1209,
+          "cumulative_training_episodes": 21762,
+          "elapsed_s": 423.775804600009
+        },
+        {
+          "generation": 33,
+          "best_cost": 0.9343225552505251,
+          "mean_cost": 1.013695100792676,
+          "worst_cost": 1.4594163975067962,
+          "cumulative_fitness_evaluation_calls": 1294,
+          "cumulative_unique_fitness_evaluations": 1245,
+          "cumulative_training_episodes": 22410,
+          "elapsed_s": 437.5890737000009
+        },
+        {
+          "generation": 34,
+          "best_cost": 0.9343225552505251,
+          "mean_cost": 0.9930442870279477,
+          "worst_cost": 1.0677437030355827,
+          "cumulative_fitness_evaluation_calls": 1332,
+          "cumulative_unique_fitness_evaluations": 1279,
+          "cumulative_training_episodes": 23022,
+          "elapsed_s": 448.6780635000032
+        },
+        {
+          "generation": 35,
+          "best_cost": 0.9343225552505251,
+          "mean_cost": 0.9930389016037828,
+          "worst_cost": 1.0613353880051695,
+          "cumulative_fitness_evaluation_calls": 1370,
+          "cumulative_unique_fitness_evaluations": 1316,
+          "cumulative_training_episodes": 23688,
+          "elapsed_s": 460.1403194000013
+        },
+        {
+          "generation": 36,
+          "best_cost": 0.9343225552505251,
+          "mean_cost": 0.9910522032186464,
+          "worst_cost": 1.0558690980389256,
+          "cumulative_fitness_evaluation_calls": 1408,
+          "cumulative_unique_fitness_evaluations": 1353,
+          "cumulative_training_episodes": 24354,
+          "elapsed_s": 471.605930500009
+        },
+        {
+          "generation": 37,
+          "best_cost": 0.9343225552505251,
+          "mean_cost": 1.000174154874028,
+          "worst_cost": 1.0795149023446968,
+          "cumulative_fitness_evaluation_calls": 1446,
+          "cumulative_unique_fitness_evaluations": 1389,
+          "cumulative_training_episodes": 25002,
+          "elapsed_s": 482.8275619000051
+        },
+        {
+          "generation": 38,
+          "best_cost": 0.9343225552505251,
+          "mean_cost": 0.9952652983992746,
+          "worst_cost": 1.0596476132457697,
+          "cumulative_fitness_evaluation_calls": 1484,
+          "cumulative_unique_fitness_evaluations": 1426,
+          "cumulative_training_episodes": 25668,
+          "elapsed_s": 497.2984079000016
+        },
+        {
+          "generation": 39,
+          "best_cost": 0.9343225552505251,
+          "mean_cost": 0.9895453645849542,
+          "worst_cost": 1.058435682195549,
+          "cumulative_fitness_evaluation_calls": 1522,
+          "cumulative_unique_fitness_evaluations": 1461,
+          "cumulative_training_episodes": 26298,
+          "elapsed_s": 509.96197970000503
+        },
+        {
+          "generation": 40,
+          "best_cost": 0.9343225552505251,
+          "mean_cost": 0.9871798288715781,
+          "worst_cost": 1.1050524394485963,
+          "cumulative_fitness_evaluation_calls": 1560,
+          "cumulative_unique_fitness_evaluations": 1495,
+          "cumulative_training_episodes": 26910,
+          "elapsed_s": 520.5157335000113
+        }
+      ]
+    },
+    {
+      "seed": 22,
+      "genome": [
+        92.21235258320232,
+        0.8960033980237428,
+        0.3470809265560396,
+        0.8796243554515198,
+        0.2651920959191954,
+        82.20025944393686,
+        0.6019107742950041,
+        0.1376105930734905,
+        0.5846681640586583,
+        0.1615476307782962
+      ],
+      "plan_a": [
+        29,
+        11,
+        28,
+        8
+      ],
+      "plan_b": [
+        25,
+        8,
+        25,
+        8
+      ],
+      "train_cost": 0.9238597004267304,
+      "validation_cost": 1.0895559211403938,
+      "fitness_evaluation_calls": 1560,
+      "unique_fitness_evaluations": 1432,
+      "training_simulation_episodes": 25776,
+      "validation_simulation_episodes": 9,
+      "runtime_s": 480.8474416999961,
+      "history": [
+        {
+          "generation": 0,
+          "best_cost": 1.5927325013137783,
+          "mean_cost": 3.2963161509661747,
+          "worst_cost": 4.78056267838419,
+          "cumulative_fitness_evaluation_calls": 40,
+          "cumulative_unique_fitness_evaluations": 40,
+          "cumulative_training_episodes": 720,
+          "elapsed_s": 14.979641300000367
+        },
+        {
+          "generation": 1,
+          "best_cost": 1.4104394173643258,
+          "mean_cost": 2.62429376750844,
+          "worst_cost": 5.901785024150007,
+          "cumulative_fitness_evaluation_calls": 78,
+          "cumulative_unique_fitness_evaluations": 76,
+          "cumulative_training_episodes": 1368,
+          "elapsed_s": 27.477754299994558
+        },
+        {
+          "generation": 2,
+          "best_cost": 1.0706397793098135,
+          "mean_cost": 1.7810478503470109,
+          "worst_cost": 3.0155143954969246,
+          "cumulative_fitness_evaluation_calls": 116,
+          "cumulative_unique_fitness_evaluations": 112,
+          "cumulative_training_episodes": 2016,
+          "elapsed_s": 37.52069009999104
+        },
+        {
+          "generation": 3,
+          "best_cost": 0.9523165214842059,
+          "mean_cost": 1.438982071227278,
+          "worst_cost": 1.9581442054725084,
+          "cumulative_fitness_evaluation_calls": 154,
+          "cumulative_unique_fitness_evaluations": 150,
+          "cumulative_training_episodes": 2700,
+          "elapsed_s": 48.992705199998454
+        },
+        {
+          "generation": 4,
+          "best_cost": 0.9523165214842059,
+          "mean_cost": 1.2765588585710987,
+          "worst_cost": 1.7104539279614726,
+          "cumulative_fitness_evaluation_calls": 192,
+          "cumulative_unique_fitness_evaluations": 187,
+          "cumulative_training_episodes": 3366,
+          "elapsed_s": 65.29965559999982
+        },
+        {
+          "generation": 5,
+          "best_cost": 0.9523165214842059,
+          "mean_cost": 1.18335566044605,
+          "worst_cost": 1.4541694488203085,
+          "cumulative_fitness_evaluation_calls": 230,
+          "cumulative_unique_fitness_evaluations": 224,
+          "cumulative_training_episodes": 4032,
+          "elapsed_s": 79.5982432999881
+        },
+        {
+          "generation": 6,
+          "best_cost": 0.9523165214842059,
+          "mean_cost": 1.0996349070890112,
+          "worst_cost": 1.3371957725001422,
+          "cumulative_fitness_evaluation_calls": 268,
+          "cumulative_unique_fitness_evaluations": 260,
+          "cumulative_training_episodes": 4680,
+          "elapsed_s": 93.62252789999184
+        },
+        {
+          "generation": 7,
+          "best_cost": 0.9523165214842059,
+          "mean_cost": 1.0883405294194404,
+          "worst_cost": 1.2517948387668065,
+          "cumulative_fitness_evaluation_calls": 306,
+          "cumulative_unique_fitness_evaluations": 294,
+          "cumulative_training_episodes": 5292,
+          "elapsed_s": 106.0218135999894
+        },
+        {
+          "generation": 8,
+          "best_cost": 0.9513144244484769,
+          "mean_cost": 1.0594338605852829,
+          "worst_cost": 1.2283245044082847,
+          "cumulative_fitness_evaluation_calls": 344,
+          "cumulative_unique_fitness_evaluations": 329,
+          "cumulative_training_episodes": 5922,
+          "elapsed_s": 118.76585909999267
+        },
+        {
+          "generation": 9,
+          "best_cost": 0.9513144244484769,
+          "mean_cost": 1.033502771751859,
+          "worst_cost": 1.1318147718910954,
+          "cumulative_fitness_evaluation_calls": 382,
+          "cumulative_unique_fitness_evaluations": 364,
+          "cumulative_training_episodes": 6552,
+          "elapsed_s": 131.4992637999967
+        },
+        {
+          "generation": 10,
+          "best_cost": 0.9513144244484769,
+          "mean_cost": 1.0428305474433475,
+          "worst_cost": 1.1915167945553595,
+          "cumulative_fitness_evaluation_calls": 420,
+          "cumulative_unique_fitness_evaluations": 402,
+          "cumulative_training_episodes": 7236,
+          "elapsed_s": 144.9640020999941
+        },
+        {
+          "generation": 11,
+          "best_cost": 0.9461169324278633,
+          "mean_cost": 1.032082831478219,
+          "worst_cost": 1.1930674793005909,
+          "cumulative_fitness_evaluation_calls": 458,
+          "cumulative_unique_fitness_evaluations": 437,
+          "cumulative_training_episodes": 7866,
+          "elapsed_s": 155.43245389999356
+        },
+        {
+          "generation": 12,
+          "best_cost": 0.9461169324278633,
+          "mean_cost": 1.0363891198825743,
+          "worst_cost": 1.2897055036835263,
+          "cumulative_fitness_evaluation_calls": 496,
+          "cumulative_unique_fitness_evaluations": 474,
+          "cumulative_training_episodes": 8532,
+          "elapsed_s": 166.40581699999166
+        },
+        {
+          "generation": 13,
+          "best_cost": 0.9461169324278633,
+          "mean_cost": 1.0139477971193926,
+          "worst_cost": 1.1387675502426888,
+          "cumulative_fitness_evaluation_calls": 534,
+          "cumulative_unique_fitness_evaluations": 511,
+          "cumulative_training_episodes": 9198,
+          "elapsed_s": 178.513881699997
+        },
+        {
+          "generation": 14,
+          "best_cost": 0.9380664895034609,
+          "mean_cost": 1.0144841280090402,
+          "worst_cost": 1.376159659889135,
+          "cumulative_fitness_evaluation_calls": 572,
+          "cumulative_unique_fitness_evaluations": 545,
+          "cumulative_training_episodes": 9810,
+          "elapsed_s": 188.3627689999994
+        },
+        {
+          "generation": 15,
+          "best_cost": 0.9380664895034609,
+          "mean_cost": 1.0327929672133291,
+          "worst_cost": 1.247976629680443,
+          "cumulative_fitness_evaluation_calls": 610,
+          "cumulative_unique_fitness_evaluations": 582,
+          "cumulative_training_episodes": 10476,
+          "elapsed_s": 200.25229350000154
+        },
+        {
+          "generation": 16,
+          "best_cost": 0.9380664895034609,
+          "mean_cost": 1.0197951200570907,
+          "worst_cost": 1.1262627025583043,
+          "cumulative_fitness_evaluation_calls": 648,
+          "cumulative_unique_fitness_evaluations": 619,
+          "cumulative_training_episodes": 11142,
+          "elapsed_s": 211.88795879999816
+        },
+        {
+          "generation": 17,
+          "best_cost": 0.9380664895034609,
+          "mean_cost": 1.0190004324467155,
+          "worst_cost": 1.148612924037424,
+          "cumulative_fitness_evaluation_calls": 686,
+          "cumulative_unique_fitness_evaluations": 656,
+          "cumulative_training_episodes": 11808,
+          "elapsed_s": 222.47647609999694
+        },
+        {
+          "generation": 18,
+          "best_cost": 0.9380664895034609,
+          "mean_cost": 1.0128334283078089,
+          "worst_cost": 1.1102359878853671,
+          "cumulative_fitness_evaluation_calls": 724,
+          "cumulative_unique_fitness_evaluations": 691,
+          "cumulative_training_episodes": 12438,
+          "elapsed_s": 233.4771378000005
+        },
+        {
+          "generation": 19,
+          "best_cost": 0.9380664895034609,
+          "mean_cost": 0.9973053766627459,
+          "worst_cost": 1.0823747963557269,
+          "cumulative_fitness_evaluation_calls": 762,
+          "cumulative_unique_fitness_evaluations": 725,
+          "cumulative_training_episodes": 13050,
+          "elapsed_s": 245.15421209999477
+        },
+        {
+          "generation": 20,
+          "best_cost": 0.9322593582789936,
+          "mean_cost": 1.0063789970479582,
+          "worst_cost": 1.0672665201161455,
+          "cumulative_fitness_evaluation_calls": 800,
+          "cumulative_unique_fitness_evaluations": 762,
+          "cumulative_training_episodes": 13716,
+          "elapsed_s": 257.6428978999902
+        },
+        {
+          "generation": 21,
+          "best_cost": 0.9289057792798907,
+          "mean_cost": 1.0053796664678503,
+          "worst_cost": 1.172927016045613,
+          "cumulative_fitness_evaluation_calls": 838,
+          "cumulative_unique_fitness_evaluations": 798,
+          "cumulative_training_episodes": 14364,
+          "elapsed_s": 270.9422135999921
+        },
+        {
+          "generation": 22,
+          "best_cost": 0.9289057792798907,
+          "mean_cost": 0.9985185476035751,
+          "worst_cost": 1.1081333394045108,
+          "cumulative_fitness_evaluation_calls": 876,
+          "cumulative_unique_fitness_evaluations": 832,
+          "cumulative_training_episodes": 14976,
+          "elapsed_s": 281.87489739999
+        },
+        {
+          "generation": 23,
+          "best_cost": 0.9289057792798907,
+          "mean_cost": 1.0034449492798436,
+          "worst_cost": 1.164147804140439,
+          "cumulative_fitness_evaluation_calls": 914,
+          "cumulative_unique_fitness_evaluations": 868,
+          "cumulative_training_episodes": 15624,
+          "elapsed_s": 296.9470078000013
+        },
+        {
+          "generation": 24,
+          "best_cost": 0.9289057792798907,
+          "mean_cost": 1.0141578155314748,
+          "worst_cost": 1.219341837583129,
+          "cumulative_fitness_evaluation_calls": 952,
+          "cumulative_unique_fitness_evaluations": 904,
+          "cumulative_training_episodes": 16272,
+          "elapsed_s": 309.2513661999983
+        },
+        {
+          "generation": 25,
+          "best_cost": 0.9289057792798907,
+          "mean_cost": 1.0198341214380036,
+          "worst_cost": 1.406373796982673,
+          "cumulative_fitness_evaluation_calls": 990,
+          "cumulative_unique_fitness_evaluations": 941,
+          "cumulative_training_episodes": 16938,
+          "elapsed_s": 321.8654888999881
+        },
+        {
+          "generation": 26,
+          "best_cost": 0.9289057792798907,
+          "mean_cost": 1.012193109619335,
+          "worst_cost": 1.2041316377308342,
+          "cumulative_fitness_evaluation_calls": 1028,
+          "cumulative_unique_fitness_evaluations": 979,
+          "cumulative_training_episodes": 17622,
+          "elapsed_s": 334.39783129999705
+        },
+        {
+          "generation": 27,
+          "best_cost": 0.9289057792798907,
+          "mean_cost": 1.0083602909183393,
+          "worst_cost": 1.136762833446352,
+          "cumulative_fitness_evaluation_calls": 1066,
+          "cumulative_unique_fitness_evaluations": 1014,
+          "cumulative_training_episodes": 18252,
+          "elapsed_s": 344.0592835999996
+        },
+        {
+          "generation": 28,
+          "best_cost": 0.9289057792798907,
+          "mean_cost": 0.991308820675218,
+          "worst_cost": 1.070968729344906,
+          "cumulative_fitness_evaluation_calls": 1104,
+          "cumulative_unique_fitness_evaluations": 1046,
+          "cumulative_training_episodes": 18828,
+          "elapsed_s": 356.2858014999947
+        },
+        {
+          "generation": 29,
+          "best_cost": 0.9289057792798907,
+          "mean_cost": 0.9997274940880679,
+          "worst_cost": 1.1322649180496656,
+          "cumulative_fitness_evaluation_calls": 1142,
+          "cumulative_unique_fitness_evaluations": 1076,
+          "cumulative_training_episodes": 19368,
+          "elapsed_s": 365.325803300002
+        },
+        {
+          "generation": 30,
+          "best_cost": 0.9289057792798907,
+          "mean_cost": 1.0078983384924611,
+          "worst_cost": 1.1132860093811847,
+          "cumulative_fitness_evaluation_calls": 1180,
+          "cumulative_unique_fitness_evaluations": 1113,
+          "cumulative_training_episodes": 20034,
+          "elapsed_s": 377.41171380000014
+        },
+        {
+          "generation": 31,
+          "best_cost": 0.9242448052080695,
+          "mean_cost": 1.0147705116018173,
+          "worst_cost": 1.1729969353304708,
+          "cumulative_fitness_evaluation_calls": 1218,
+          "cumulative_unique_fitness_evaluations": 1147,
+          "cumulative_training_episodes": 20646,
+          "elapsed_s": 388.1041430999903
+        },
+        {
+          "generation": 32,
+          "best_cost": 0.9242448052080695,
+          "mean_cost": 1.0142602274908872,
+          "worst_cost": 1.116440255510349,
+          "cumulative_fitness_evaluation_calls": 1256,
+          "cumulative_unique_fitness_evaluations": 1181,
+          "cumulative_training_episodes": 21258,
+          "elapsed_s": 401.19715149998956
+        },
+        {
+          "generation": 33,
+          "best_cost": 0.9242448052080695,
+          "mean_cost": 1.012328845220416,
+          "worst_cost": 1.1278244008287954,
+          "cumulative_fitness_evaluation_calls": 1294,
+          "cumulative_unique_fitness_evaluations": 1217,
+          "cumulative_training_episodes": 21906,
+          "elapsed_s": 414.8806953999883
+        },
+        {
+          "generation": 34,
+          "best_cost": 0.9242448052080695,
+          "mean_cost": 1.0153509176362177,
+          "worst_cost": 1.1385145297673698,
+          "cumulative_fitness_evaluation_calls": 1332,
+          "cumulative_unique_fitness_evaluations": 1252,
+          "cumulative_training_episodes": 22536,
+          "elapsed_s": 426.3379971999966
+        },
+        {
+          "generation": 35,
+          "best_cost": 0.9242448052080695,
+          "mean_cost": 1.00986779696969,
+          "worst_cost": 1.1054652455790641,
+          "cumulative_fitness_evaluation_calls": 1370,
+          "cumulative_unique_fitness_evaluations": 1284,
+          "cumulative_training_episodes": 23112,
+          "elapsed_s": 435.6812357000017
+        },
+        {
+          "generation": 36,
+          "best_cost": 0.9242448052080695,
+          "mean_cost": 1.0099418616009186,
+          "worst_cost": 1.1220131390573267,
+          "cumulative_fitness_evaluation_calls": 1408,
+          "cumulative_unique_fitness_evaluations": 1318,
+          "cumulative_training_episodes": 23724,
+          "elapsed_s": 446.6161766000005
+        },
+        {
+          "generation": 37,
+          "best_cost": 0.9238597004267304,
+          "mean_cost": 1.0018191613518548,
+          "worst_cost": 1.1320278952967202,
+          "cumulative_fitness_evaluation_calls": 1446,
+          "cumulative_unique_fitness_evaluations": 1348,
+          "cumulative_training_episodes": 24264,
+          "elapsed_s": 455.9901769999997
+        },
+        {
+          "generation": 38,
+          "best_cost": 0.9238597004267304,
+          "mean_cost": 0.9851142529957215,
+          "worst_cost": 1.1819107237864497,
+          "cumulative_fitness_evaluation_calls": 1484,
+          "cumulative_unique_fitness_evaluations": 1377,
+          "cumulative_training_episodes": 24786,
+          "elapsed_s": 464.1150985999993
+        },
+        {
+          "generation": 39,
+          "best_cost": 0.9238597004267304,
+          "mean_cost": 0.9984331406044875,
+          "worst_cost": 1.1568279379510116,
+          "cumulative_fitness_evaluation_calls": 1522,
+          "cumulative_unique_fitness_evaluations": 1406,
+          "cumulative_training_episodes": 25308,
+          "elapsed_s": 472.98004959999525
+        },
+        {
+          "generation": 40,
+          "best_cost": 0.9238597004267304,
+          "mean_cost": 0.9970002082363252,
+          "worst_cost": 1.1857489664978758,
+          "cumulative_fitness_evaluation_calls": 1560,
+          "cumulative_unique_fitness_evaluations": 1432,
+          "cumulative_training_episodes": 25776,
+          "elapsed_s": 480.5034117999894
+        }
+      ]
+    },
+    {
+      "seed": 33,
+      "genome": [
+        82.47994088066929,
+        0.9338684862288827,
+        0.3272157329101521,
+        0.929041357015284,
+        0.1,
+        104.19583826725551,
+        0.8783772335212086,
+        0.35276995924253746,
+        0.7882272187990782,
+        0.35024047467991115
+      ],
+      "plan_a": [
+        25,
+        8,
+        25,
+        8
+      ],
+      "plan_b": [
+        33,
+        13,
+        29,
+        13
+      ],
+      "train_cost": 0.9198250596392277,
+      "validation_cost": 1.1313031747409381,
+      "fitness_evaluation_calls": 1560,
+      "unique_fitness_evaluations": 1480,
+      "training_simulation_episodes": 26640,
+      "validation_simulation_episodes": 9,
+      "runtime_s": 463.7177806000109,
+      "history": [
+        {
+          "generation": 0,
+          "best_cost": 1.8408598009918744,
+          "mean_cost": 3.6471498341933595,
+          "worst_cost": 6.403028324965327,
+          "cumulative_fitness_evaluation_calls": 40,
+          "cumulative_unique_fitness_evaluations": 40,
+          "cumulative_training_episodes": 720,
+          "elapsed_s": 14.476110500007053
+        },
+        {
+          "generation": 1,
+          "best_cost": 1.3950618754292587,
+          "mean_cost": 2.8359153591374726,
+          "worst_cost": 4.600193536714405,
+          "cumulative_fitness_evaluation_calls": 78,
+          "cumulative_unique_fitness_evaluations": 77,
+          "cumulative_training_episodes": 1386,
+          "elapsed_s": 25.35131480000564
+        },
+        {
+          "generation": 2,
+          "best_cost": 1.2263103252076908,
+          "mean_cost": 2.111900193066215,
+          "worst_cost": 3.438604043448595,
+          "cumulative_fitness_evaluation_calls": 116,
+          "cumulative_unique_fitness_evaluations": 114,
+          "cumulative_training_episodes": 2052,
+          "elapsed_s": 36.414218400008394
+        },
+        {
+          "generation": 3,
+          "best_cost": 1.1692146491855264,
+          "mean_cost": 1.6019087913443393,
+          "worst_cost": 2.6923285450665646,
+          "cumulative_fitness_evaluation_calls": 154,
+          "cumulative_unique_fitness_evaluations": 152,
+          "cumulative_training_episodes": 2736,
+          "elapsed_s": 47.00354090001201
+        },
+        {
+          "generation": 4,
+          "best_cost": 1.1375046164437128,
+          "mean_cost": 1.3838923944392936,
+          "worst_cost": 1.825066757838147,
+          "cumulative_fitness_evaluation_calls": 192,
+          "cumulative_unique_fitness_evaluations": 189,
+          "cumulative_training_episodes": 3402,
+          "elapsed_s": 59.46042329999909
+        },
+        {
+          "generation": 5,
+          "best_cost": 1.1375046164437128,
+          "mean_cost": 1.248297931150295,
+          "worst_cost": 1.5075106405206595,
+          "cumulative_fitness_evaluation_calls": 230,
+          "cumulative_unique_fitness_evaluations": 226,
+          "cumulative_training_episodes": 4068,
+          "elapsed_s": 70.22866990001057
+        },
+        {
+          "generation": 6,
+          "best_cost": 1.1281530715792893,
+          "mean_cost": 1.2001842840789485,
+          "worst_cost": 1.3509042326532594,
+          "cumulative_fitness_evaluation_calls": 268,
+          "cumulative_unique_fitness_evaluations": 261,
+          "cumulative_training_episodes": 4698,
+          "elapsed_s": 80.30417550000129
+        },
+        {
+          "generation": 7,
+          "best_cost": 1.069074523686391,
+          "mean_cost": 1.1899113482272585,
+          "worst_cost": 1.5638208501454438,
+          "cumulative_fitness_evaluation_calls": 306,
+          "cumulative_unique_fitness_evaluations": 294,
+          "cumulative_training_episodes": 5292,
+          "elapsed_s": 91.96093760000076
+        },
+        {
+          "generation": 8,
+          "best_cost": 1.069074523686391,
+          "mean_cost": 1.152350763705519,
+          "worst_cost": 1.30665269849817,
+          "cumulative_fitness_evaluation_calls": 344,
+          "cumulative_unique_fitness_evaluations": 327,
+          "cumulative_training_episodes": 5886,
+          "elapsed_s": 102.71967460001179
+        },
+        {
+          "generation": 9,
+          "best_cost": 1.029862922162722,
+          "mean_cost": 1.1141040210093147,
+          "worst_cost": 1.3583287654118574,
+          "cumulative_fitness_evaluation_calls": 382,
+          "cumulative_unique_fitness_evaluations": 363,
+          "cumulative_training_episodes": 6534,
+          "elapsed_s": 112.91164830001071
+        },
+        {
+          "generation": 10,
+          "best_cost": 1.0213304931510236,
+          "mean_cost": 1.0802634700476488,
+          "worst_cost": 1.2256651387164819,
+          "cumulative_fitness_evaluation_calls": 420,
+          "cumulative_unique_fitness_evaluations": 401,
+          "cumulative_training_episodes": 7218,
+          "elapsed_s": 124.28164060000563
+        },
+        {
+          "generation": 11,
+          "best_cost": 0.9957875320371633,
+          "mean_cost": 1.0484916971561433,
+          "worst_cost": 1.226851982656199,
+          "cumulative_fitness_evaluation_calls": 458,
+          "cumulative_unique_fitness_evaluations": 438,
+          "cumulative_training_episodes": 7884,
+          "elapsed_s": 134.9794755000039
+        },
+        {
+          "generation": 12,
+          "best_cost": 0.9795465481502641,
+          "mean_cost": 1.0399926202753496,
+          "worst_cost": 1.107685319346376,
+          "cumulative_fitness_evaluation_calls": 496,
+          "cumulative_unique_fitness_evaluations": 475,
+          "cumulative_training_episodes": 8550,
+          "elapsed_s": 145.80342790001305
+        },
+        {
+          "generation": 13,
+          "best_cost": 0.9650335611057107,
+          "mean_cost": 1.0393071541818828,
+          "worst_cost": 1.2029342263661753,
+          "cumulative_fitness_evaluation_calls": 534,
+          "cumulative_unique_fitness_evaluations": 511,
+          "cumulative_training_episodes": 9198,
+          "elapsed_s": 156.72425910001039
+        },
+        {
+          "generation": 14,
+          "best_cost": 0.9650335611057107,
+          "mean_cost": 1.0331073958339696,
+          "worst_cost": 1.140007518717151,
+          "cumulative_fitness_evaluation_calls": 572,
+          "cumulative_unique_fitness_evaluations": 548,
+          "cumulative_training_episodes": 9864,
+          "elapsed_s": 168.6537004000129
+        },
+        {
+          "generation": 15,
+          "best_cost": 0.9650335611057107,
+          "mean_cost": 1.0279894453124647,
+          "worst_cost": 1.1254713385532258,
+          "cumulative_fitness_evaluation_calls": 610,
+          "cumulative_unique_fitness_evaluations": 586,
+          "cumulative_training_episodes": 10548,
+          "elapsed_s": 181.98968440000317
+        },
+        {
+          "generation": 16,
+          "best_cost": 0.9650335611057107,
+          "mean_cost": 1.0267778454921974,
+          "worst_cost": 1.1410767231046473,
+          "cumulative_fitness_evaluation_calls": 648,
+          "cumulative_unique_fitness_evaluations": 624,
+          "cumulative_training_episodes": 11232,
+          "elapsed_s": 195.83411380001053
+        },
+        {
+          "generation": 17,
+          "best_cost": 0.9476129352598692,
+          "mean_cost": 1.008906713888615,
+          "worst_cost": 1.1135687108695431,
+          "cumulative_fitness_evaluation_calls": 686,
+          "cumulative_unique_fitness_evaluations": 661,
+          "cumulative_training_episodes": 11898,
+          "elapsed_s": 208.85470460000215
+        },
+        {
+          "generation": 18,
+          "best_cost": 0.9476129352598692,
+          "mean_cost": 1.0058513015859112,
+          "worst_cost": 1.0841145552189706,
+          "cumulative_fitness_evaluation_calls": 724,
+          "cumulative_unique_fitness_evaluations": 699,
+          "cumulative_training_episodes": 12582,
+          "elapsed_s": 221.70954260000144
+        },
+        {
+          "generation": 19,
+          "best_cost": 0.9476129352598692,
+          "mean_cost": 1.0066487083636493,
+          "worst_cost": 1.092263859633643,
+          "cumulative_fitness_evaluation_calls": 762,
+          "cumulative_unique_fitness_evaluations": 735,
+          "cumulative_training_episodes": 13230,
+          "elapsed_s": 234.6033235000068
+        },
+        {
+          "generation": 20,
+          "best_cost": 0.9476129352598692,
+          "mean_cost": 1.0067570608043757,
+          "worst_cost": 1.0946276337576257,
+          "cumulative_fitness_evaluation_calls": 800,
+          "cumulative_unique_fitness_evaluations": 772,
+          "cumulative_training_episodes": 13896,
+          "elapsed_s": 248.11917320000066
+        },
+        {
+          "generation": 21,
+          "best_cost": 0.9476129352598692,
+          "mean_cost": 1.0076903120684535,
+          "worst_cost": 1.1251162932076957,
+          "cumulative_fitness_evaluation_calls": 838,
+          "cumulative_unique_fitness_evaluations": 808,
+          "cumulative_training_episodes": 14544,
+          "elapsed_s": 259.55562670000654
+        },
+        {
+          "generation": 22,
+          "best_cost": 0.9476129352598692,
+          "mean_cost": 1.0117656301291647,
+          "worst_cost": 1.1767759092894299,
+          "cumulative_fitness_evaluation_calls": 876,
+          "cumulative_unique_fitness_evaluations": 846,
+          "cumulative_training_episodes": 15228,
+          "elapsed_s": 270.4679065000091
+        },
+        {
+          "generation": 23,
+          "best_cost": 0.9476129352598692,
+          "mean_cost": 1.0019654313534,
+          "worst_cost": 1.0602908809341776,
+          "cumulative_fitness_evaluation_calls": 914,
+          "cumulative_unique_fitness_evaluations": 884,
+          "cumulative_training_episodes": 15912,
+          "elapsed_s": 281.0600848000031
+        },
+        {
+          "generation": 24,
+          "best_cost": 0.9450491915928377,
+          "mean_cost": 0.9955805874697188,
+          "worst_cost": 1.125178648589576,
+          "cumulative_fitness_evaluation_calls": 952,
+          "cumulative_unique_fitness_evaluations": 920,
+          "cumulative_training_episodes": 16560,
+          "elapsed_s": 290.9048047000106
+        },
+        {
+          "generation": 25,
+          "best_cost": 0.9397245084468767,
+          "mean_cost": 0.9944470474202992,
+          "worst_cost": 1.0797430699327708,
+          "cumulative_fitness_evaluation_calls": 990,
+          "cumulative_unique_fitness_evaluations": 954,
+          "cumulative_training_episodes": 17172,
+          "elapsed_s": 300.8420685000019
+        },
+        {
+          "generation": 26,
+          "best_cost": 0.9397245084468767,
+          "mean_cost": 0.9914798736828278,
+          "worst_cost": 1.0495543565452519,
+          "cumulative_fitness_evaluation_calls": 1028,
+          "cumulative_unique_fitness_evaluations": 986,
+          "cumulative_training_episodes": 17748,
+          "elapsed_s": 309.71347090000927
+        },
+        {
+          "generation": 27,
+          "best_cost": 0.9375098401018445,
+          "mean_cost": 0.9985470461449374,
+          "worst_cost": 1.1094941548893251,
+          "cumulative_fitness_evaluation_calls": 1066,
+          "cumulative_unique_fitness_evaluations": 1023,
+          "cumulative_training_episodes": 18414,
+          "elapsed_s": 320.07764580000367
+        },
+        {
+          "generation": 28,
+          "best_cost": 0.9375098401018445,
+          "mean_cost": 0.9980752481578206,
+          "worst_cost": 1.0924899332826663,
+          "cumulative_fitness_evaluation_calls": 1104,
+          "cumulative_unique_fitness_evaluations": 1058,
+          "cumulative_training_episodes": 19044,
+          "elapsed_s": 330.21939589999965
+        },
+        {
+          "generation": 29,
+          "best_cost": 0.9375098401018445,
+          "mean_cost": 0.9931574057641193,
+          "worst_cost": 1.1420179216168589,
+          "cumulative_fitness_evaluation_calls": 1142,
+          "cumulative_unique_fitness_evaluations": 1094,
+          "cumulative_training_episodes": 19692,
+          "elapsed_s": 340.34254870000586
+        },
+        {
+          "generation": 30,
+          "best_cost": 0.9280707534494916,
+          "mean_cost": 0.9858367102479002,
+          "worst_cost": 1.084218997318192,
+          "cumulative_fitness_evaluation_calls": 1180,
+          "cumulative_unique_fitness_evaluations": 1132,
+          "cumulative_training_episodes": 20376,
+          "elapsed_s": 352.3751038000046
+        },
+        {
+          "generation": 31,
+          "best_cost": 0.9280707534494916,
+          "mean_cost": 0.9926302273988059,
+          "worst_cost": 1.2609092834849924,
+          "cumulative_fitness_evaluation_calls": 1218,
+          "cumulative_unique_fitness_evaluations": 1167,
+          "cumulative_training_episodes": 21006,
+          "elapsed_s": 365.2944271000015
+        },
+        {
+          "generation": 32,
+          "best_cost": 0.9280707534494916,
+          "mean_cost": 0.9970162729102346,
+          "worst_cost": 1.2981822753093597,
+          "cumulative_fitness_evaluation_calls": 1256,
+          "cumulative_unique_fitness_evaluations": 1202,
+          "cumulative_training_episodes": 21636,
+          "elapsed_s": 375.8155465000018
+        },
+        {
+          "generation": 33,
+          "best_cost": 0.9280707534494916,
+          "mean_cost": 0.978903753533832,
+          "worst_cost": 1.0638749743234,
+          "cumulative_fitness_evaluation_calls": 1294,
+          "cumulative_unique_fitness_evaluations": 1237,
+          "cumulative_training_episodes": 22266,
+          "elapsed_s": 386.80233299999963
+        },
+        {
+          "generation": 34,
+          "best_cost": 0.9280707534494916,
+          "mean_cost": 0.9793445832069516,
+          "worst_cost": 1.098146391607943,
+          "cumulative_fitness_evaluation_calls": 1332,
+          "cumulative_unique_fitness_evaluations": 1272,
+          "cumulative_training_episodes": 22896,
+          "elapsed_s": 397.7687020000012
+        },
+        {
+          "generation": 35,
+          "best_cost": 0.9280707534494916,
+          "mean_cost": 0.9866189400277825,
+          "worst_cost": 1.1171733669968251,
+          "cumulative_fitness_evaluation_calls": 1370,
+          "cumulative_unique_fitness_evaluations": 1305,
+          "cumulative_training_episodes": 23490,
+          "elapsed_s": 407.53590400000394
+        },
+        {
+          "generation": 36,
+          "best_cost": 0.9280707534494916,
+          "mean_cost": 0.9824609921423061,
+          "worst_cost": 1.1025666163189678,
+          "cumulative_fitness_evaluation_calls": 1408,
+          "cumulative_unique_fitness_evaluations": 1342,
+          "cumulative_training_episodes": 24156,
+          "elapsed_s": 418.943929800007
+        },
+        {
+          "generation": 37,
+          "best_cost": 0.9280707534494916,
+          "mean_cost": 1.0009505695930063,
+          "worst_cost": 1.3049611039957982,
+          "cumulative_fitness_evaluation_calls": 1446,
+          "cumulative_unique_fitness_evaluations": 1377,
+          "cumulative_training_episodes": 24786,
+          "elapsed_s": 429.9666939000017
+        },
+        {
+          "generation": 38,
+          "best_cost": 0.9198250596392277,
+          "mean_cost": 0.9830028512888586,
+          "worst_cost": 1.124506161657609,
+          "cumulative_fitness_evaluation_calls": 1484,
+          "cumulative_unique_fitness_evaluations": 1409,
+          "cumulative_training_episodes": 25362,
+          "elapsed_s": 440.3936422000115
+        },
+        {
+          "generation": 39,
+          "best_cost": 0.9198250596392277,
+          "mean_cost": 0.9888684693257377,
+          "worst_cost": 1.2741266979378612,
+          "cumulative_fitness_evaluation_calls": 1522,
+          "cumulative_unique_fitness_evaluations": 1446,
+          "cumulative_training_episodes": 26028,
+          "elapsed_s": 451.16157740000926
+        },
+        {
+          "generation": 40,
+          "best_cost": 0.9198250596392277,
+          "mean_cost": 0.9792835358827711,
+          "worst_cost": 1.0803518304278503,
+          "cumulative_fitness_evaluation_calls": 1560,
+          "cumulative_unique_fitness_evaluations": 1480,
+          "cumulative_training_episodes": 26640,
+          "elapsed_s": 463.36293780000415
+        }
+      ]
+    }
+  ]
+}

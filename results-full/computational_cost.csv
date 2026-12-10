@@ -1,0 +1,20 @@
+controller,run_seed,phase,fitness_evaluation_calls,unique_fitness_evaluations,training_episodes,validation_episodes,test_episodes,runtime_s
+Baseline,0,train_val,,,18.0,9.0,,1.378934600012144
+GA,ALL,evolution_validation,4680.0,4407.0,79326.0,27.0,,1465.4711820000084
+GP,ALL,evolution_validation,3750.0,1186.0,21348.0,135.0,,928.433746900002
+GP + Ensemble,ALL,evolution_validation,3750.0,1472.0,26496.0,135.0,,1342.539380599992
+Predictor: RF,42,model_fit,,,,,,30.406873699990683
+Predictor: HGB,42,model_fit,,,,,,8.240732700010994
+Predictor: Ridge,42,model_fit,,,,,,0.16943739999260288
+Predictor: Stacking,42,model_fit,,,,,,0.009028000000398606
+Predictor: Stacking,42,inference_per_scenario,,,,,,0.062362366671247095
+Baseline,0,test_eval,,,,,60.0,2.482278600014979
+GA,11,test_eval,,,,,60.0,2.364289400022244
+GA,22,test_eval,,,,,60.0,2.474287800010643
+GA,33,test_eval,,,,,60.0,2.2776275999931386
+GP,101,test_eval,,,,,60.0,5.117924400037737
+GP,202,test_eval,,,,,60.0,5.726075399972615
+GP,303,test_eval,,,,,60.0,5.819011999992654
+GP + Ensemble,101,test_eval,,,,,60.0,7.23898109998845
+GP + Ensemble,202,test_eval,,,,,60.0,7.116926400005468
+GP + Ensemble,303,test_eval,,,,,60.0,6.988551199960057

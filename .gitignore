@@ -1,0 +1,40 @@
+# Python environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode and editor caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest-tmp/
+htmlcov/
+.coverage
+.coverage.*
+
+# Jupyter runtime data (keep notebooks and executed outputs)
+.ipynb_checkpoints/
+
+# Local caches and generated temporary checks
+.mplconfig/
+.uv-cache/
+.clean-setup-check/
+.quick-results/
+.submission-notebook-check.ipynb
+
+# Logs, process IDs, and OS metadata
+*.log
+*.pid
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local secrets and settings
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# The original course handout is for reference, not a project deliverable
+/Project ML.docx

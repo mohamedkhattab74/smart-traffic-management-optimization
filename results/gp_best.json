@@ -1,0 +1,145 @@
+{
+  "champion_seed": 101,
+  "tree": [
+    "add",
+    [
+      "term",
+      "Q"
+    ],
+    [
+      "add",
+      [
+        "term",
+        "Q"
+      ],
+      [
+        "add",
+        [
+          "term",
+          "Q"
+        ],
+        [
+          "mul",
+          [
+            "const",
+            3.7
+          ],
+          [
+            "term",
+            "AW"
+          ]
+        ]
+      ]
+    ]
+  ],
+  "infix": "add(Q, add(Q, add(Q, mul(3.7, AW))))",
+  "simplified": "add(Q, add(Q, add(Q, mul(3.7, AW))))",
+  "nodes": 9,
+  "depth": 5,
+  "terminals_used": {
+    "AW": 1,
+    "Q": 3
+  },
+  "decision_trace": [
+    {
+      "time": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "chosen_phase": 0
+    },
+    {
+      "time": 450,
+      "scores": [
+        3.0,
+        62.2,
+        95.5,
+        0.0
+      ],
+      "chosen_phase": 2
+    },
+    {
+      "time": 900,
+      "scores": [
+        0.0,
+        81.85000000000001,
+        77.55714285714286,
+        0.0
+      ],
+      "chosen_phase": 1
+    },
+    {
+      "time": 1345,
+      "scores": [
+        50.93333333333334,
+        0.0,
+        25.200000000000003,
+        39.833333333333336
+      ],
+      "chosen_phase": 0
+    },
+    {
+      "time": 1795,
+      "scores": [
+        67.05000000000001,
+        0.0,
+        88.775,
+        0.0
+      ],
+      "chosen_phase": 2
+    }
+  ],
+  "train_cost": 0.47881083361837645,
+  "validation_cost": 0.4892554985670053,
+  "train_fitness": 0.556116389173932,
+  "fitness_evaluation_calls": 34,
+  "unique_fitness_evaluations": 20,
+  "training_simulation_episodes": 80,
+  "validation_simulation_episodes": 15,
+  "runtime_s": 9.419227999998839,
+  "runs": [
+    {
+      "seed": 101,
+      "tree": [
+        "add",
+        [
+          "term",
+          "Q"
+        ],
+        [
+          "add",
+          [
+            "term",
+            "Q"
+          ],
+          [
+            "add",
+            [
+              "term",
+              "Q"
+            ],
+            [
+              "mul",
+              [
+                "const",
+                3.7
+              ],
+              [
+                "term",
+                "AW"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "train_cost": 0.47881083361837645,
+      "validation_cost": 0.4892554985670053,
+      "train_fitness": 0.556116389173932,
+      "nodes": 9,
+      "depth": 5
+    }
+  ]
+}

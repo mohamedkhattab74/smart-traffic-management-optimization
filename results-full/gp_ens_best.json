@@ -1,0 +1,226 @@
+{
+  "champion_seed": 303,
+  "tree": [
+    "mul",
+    [
+      "pdiv",
+      [
+        "add",
+        [
+          "term",
+          "Q"
+        ],
+        [
+          "term",
+          "CUR"
+        ]
+      ],
+      [
+        "term",
+        "CUR"
+      ]
+    ],
+    [
+      "add",
+      [
+        "term",
+        "Q"
+      ],
+      [
+        "pdiv",
+        [
+          "term",
+          "Q"
+        ],
+        [
+          "term",
+          "CUR"
+        ]
+      ]
+    ]
+  ],
+  "infix": "mul(pdiv(add(Q, CUR), CUR), add(Q, pdiv(Q, CUR)))",
+  "simplified": "mul(pdiv(add(Q, CUR), CUR), add(Q, pdiv(Q, CUR)))",
+  "nodes": 11,
+  "depth": 4,
+  "terminals_used": {
+    "CUR": 3,
+    "Q": 3
+  },
+  "decision_trace": [
+    {
+      "time": 0,
+      "scores": [
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "chosen_phase": 1
+    },
+    {
+      "time": 450,
+      "scores": [
+        4.0,
+        1.0,
+        2.0,
+        2.0
+      ],
+      "chosen_phase": 0
+    },
+    {
+      "time": 900,
+      "scores": [
+        5.0,
+        24.0,
+        4.0,
+        1.0
+      ],
+      "chosen_phase": 1
+    },
+    {
+      "time": 1345,
+      "scores": [
+        3.0,
+        1.0,
+        3.0,
+        4.0
+      ],
+      "chosen_phase": 3
+    },
+    {
+      "time": 1795,
+      "scores": [
+        24.0,
+        1.0,
+        2.0,
+        3.0
+      ],
+      "chosen_phase": 0
+    }
+  ],
+  "train_cost": 0.6321197832223499,
+  "validation_cost": 0.7114548877967222,
+  "train_fitness": 0.6780395363087697,
+  "fitness_evaluation_calls": 3750,
+  "unique_fitness_evaluations": 1472,
+  "training_simulation_episodes": 26496,
+  "validation_simulation_episodes": 135,
+  "runtime_s": 1342.539380599992,
+  "runs": [
+    {
+      "seed": 101,
+      "tree": [
+        "if_gt",
+        [
+          "term",
+          "QO"
+        ],
+        [
+          "term",
+          "HW"
+        ],
+        [
+          "const",
+          -2.2
+        ],
+        [
+          "const",
+          -0.7
+        ]
+      ],
+      "train_cost": 0.7909389472297913,
+      "validation_cost": 0.9277981824179413,
+      "train_fitness": 0.8299204287112728,
+      "nodes": 5,
+      "depth": 2
+    },
+    {
+      "seed": 202,
+      "tree": [
+        "mul",
+        [
+          "max",
+          [
+            "term",
+            "HW"
+          ],
+          [
+            "mul",
+            [
+              "term",
+              "CG"
+            ],
+            [
+              "term",
+              "HW"
+            ]
+          ]
+        ],
+        [
+          "add",
+          [
+            "term",
+            "QMAX"
+          ],
+          [
+            "const",
+            -0.3
+          ]
+        ]
+      ],
+      "train_cost": 0.6283597083526291,
+      "validation_cost": 0.7147496226004387,
+      "train_fitness": 0.675927609587197,
+      "nodes": 9,
+      "depth": 4
+    },
+    {
+      "seed": 303,
+      "tree": [
+        "mul",
+        [
+          "pdiv",
+          [
+            "add",
+            [
+              "term",
+              "Q"
+            ],
+            [
+              "term",
+              "CUR"
+            ]
+          ],
+          [
+            "term",
+            "CUR"
+          ]
+        ],
+        [
+          "add",
+          [
+            "term",
+            "Q"
+          ],
+          [
+            "pdiv",
+            [
+              "term",
+              "Q"
+            ],
+            [
+              "term",
+              "CUR"
+            ]
+          ]
+        ]
+      ],
+      "train_cost": 0.6321197832223499,
+      "validation_cost": 0.7114548877967222,
+      "train_fitness": 0.6780395363087697,
+      "nodes": 11,
+      "depth": 4
+    }
+  ]
+}

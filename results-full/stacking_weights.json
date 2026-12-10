@@ -1,0 +1,21 @@
+{
+  "base_models": [
+    "RF",
+    "HGB",
+    "Ridge"
+  ],
+  "weights": [
+    0.09388174049113361,
+    0.6520709029502437,
+    0.25816141775269386
+  ],
+  "intercept": -0.03282707044236943,
+  "training_times_s": {
+    "RF": 30.406873699990683,
+    "HGB": 8.240732700010994,
+    "Ridge": 0.16943739999260288,
+    "Stacking": 0.009028000000398606
+  },
+  "inference_time_per_scenario_s": 0.062362366671247095,
+  "selected_best_individual": "HGB"
+}
